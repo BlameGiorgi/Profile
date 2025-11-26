@@ -1,0 +1,124 @@
+* {
+    margin: 0;
+    padding: 0;
+}
+
+header {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin-top: 200px;
+    width: 100%;
+
+}
+
+body {
+    background-color: hsl(185, 75%, 39%);
+
+}
+
+
+.background-one {
+    position: absolute;
+    bottom: -600px;
+    z-index: -1;
+}
+
+.background-two {
+    position: absolute;
+    top: -600px;
+    left: -300px;
+    z-index: -1;
+}
+
+.background-three {
+    position: absolute;
+    left: 0;
+    z-index: -1;
+}
+
+.background-four {
+    position: absolute;
+    bottom: 0;
+    z-index: -1;
+}
+
+.container {
+    background-color: white;
+    width: 350px;
+    height: 370px;
+    text-align: center;
+    border-radius: 10px;
+}
+
+.bg-image {
+    position: absolute;
+    left: 50%;
+    transform: translateX(-50%);
+    border-top-right-radius: 10px;
+    border-top-left-radius: 10px;
+}
+
+.avatar {
+    position: relative;
+    margin-top: 70px;
+    border-radius: 50%;
+    border: 5px solid white;
+}
+
+.name {
+    font-family: "Kumbh Sans", serif;
+    font-weight: 400;
+    font-size: 18px;
+}
+
+.location {
+    margin-top: 10px;
+    color: hsl(227, 10%, 46%);
+    font-family: "Kumbh Sans", serif;
+    font-size: 18px;
+}
+
+.footer {
+    display: flex;
+    justify-content: center;
+    margin-top: 70px;
+    gap: 50px;
+    text-align: center;
+}
+
+.follower-count {
+    font-family: "Kumbh Sans", serif;
+    font-size: 18px;
+    font-weight: 700;
+}
+
+.followers {
+    font-family: "Kumbh Sans", serif;
+    color: hsl(227, 10%, 46%);
+    font-weight: 400;
+}
+
+.like-count {
+    font-family: "Kumbh Sans", serif;
+    font-size: 18px;
+    font-weight: 700;
+}
+
+.likes {
+    font-family: "Kumbh Sans", serif;
+    font-weight: 400;
+    color: hsl(227, 10%, 46%);
+}
+
+.photo-count {
+    font-family: "Kumbh Sans", serif;
+    font-size: 18px;
+    font-weight: 700;
+}
+
+.photos {
+    font-family: "Kumbh Sans", serif;
+    font-weight: 400;
+    color: hsl(227, 10%, 46%);
+}
